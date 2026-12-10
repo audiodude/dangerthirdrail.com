@@ -457,6 +457,10 @@ iframe {
   filter: blur(14px);
 }
 
+.art-wide {
+  width: 440px;
+}
+
 .art img {
   position: relative;
   width: 100%;
